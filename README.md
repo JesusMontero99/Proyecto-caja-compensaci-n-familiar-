@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📊 Gestión Integral de Cursos y Clientes — Caja de Compensación Familiar
+# 📊 Diseño de Base de Datos para Gestión Integral de Cursos y Clientes en una Caja de Compensación Familiar
 
 ### Diseño de base de datos, automatización de datos y dashboard analítico
 
@@ -86,7 +86,7 @@ El modelo contempla 7 entidades: `EMPRESA`, `CLIENTES`, `FORMADORES`, `CURSOS`, 
 
 - Una `EMPRESA` puede tener muchos `CLIENTES` corporativos (1:N). Los clientes individuales no tienen empresa asociada.
 - Un `CLIENTE` puede tener muchas `INSCRIPCION` (1:N), y cada inscripción corresponde a un `CURSO` (N:1).
-- Cada `INSCRIPCION` puede tener muchos `PAGOS` asociados (1:N) y, opcionalmente, genera un único `CERTIFICADO` (1:1).
+- Cada `INSCRIPCION` puede tener muchos `PAGOS` asociados (1:N), y genera un único `CERTIFICADO` (1:1).
 - Un `FORMADOR` puede impartir muchos `CURSOS` (1:N).
 
 ---
